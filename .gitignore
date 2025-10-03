@@ -1,0 +1,69 @@
+# Node / JavaScript
+node_modules/
+
+# Logs
+logs/
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.pid.lock
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build output
+build/
+dist/
+out/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Caches and temp
+.cache/
+.tmp/
+tmp/
+temp/
+
+# App-generated data (do not commit local datasets)
+lancedb/
+data/
+uploads/
+storage/
+.extracted/
+
+# Editor/OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Semgrep local caches
+.semgrep/
+.semgrep_home/
+
+# ML/model caches (if any)
+transformers_cache/
+huggingface/
+hf_cache/
+.huggingface/
+.huggingface-cache/
+
+# Local models (embedding weights - large)
+models/
+
+# Semgrep scan outputs (generated)
+semgrep-report.json
+semgrep-*.json

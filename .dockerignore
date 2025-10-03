@@ -1,0 +1,57 @@
+# Node installs and logs
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# VCS
+.git
+.gitignore
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Build artifacts
+build
+dist
+out
+coverage
+.nyc_output
+
+# App data and caches
+.data
+.next
+data
+lancedb
+uploads
+storage
+.extracted
+.cache
+.tmp
+tmp
+temp
+
+# Semgrep local/cache + generated outputs
+.semgrep
+.semgrep_home
+semgrep-report.json
+semgrep-*.json
+
+# Models and ML caches (large)
+models
+transformers_cache
+huggingface
+hf_cache
+.huggingface
+.huggingface-cache
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+*.swp
+*~
